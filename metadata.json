@@ -1,0 +1,6 @@
+{
+  "name": "Peça Certa",
+  "description": "Consulta rápida de peças, toners, cilindros e códigos de compra válidos para impressoras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
